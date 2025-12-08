@@ -7,7 +7,7 @@
         <i>to wander, stroll about, roam, be unsettled, spread abroad</i>
         <br>
         <img
-            src="https://github.com/nosvagor/vagari/blob/main/share/images/friedrich/vagari-large-blue-decor.png?raw=true"
+            src="https://github.com/cogikyo/vagari/blob/master/share/images/friedrich/vagari-large-blue-decor.png?raw=true"
             width="50%"
             alt="Wanderers: a short film by Erik Wernquist"
             title="Wanderers: a short film by Erik Wernquist"
@@ -16,30 +16,30 @@
 </a>
 
 <p align="center">
-<a href="https://github.com/nosvagor/vagari/discussions">
+<a href="https://github.com/cogikyo/vagari/discussions">
     <img
-        src="https://img.shields.io/github/discussions/nosvagor/vagari?color=7492ef&logo=github&labelColor=222536&logoColor=7492ef&style=for-the-badge"
+        src="https://img.shields.io/github/discussions/cogikyo/vagari?color=7492ef&logo=github&labelColor=222536&logoColor=7492ef&style=for-the-badge"
         title="alright then, keep your secrets"
     >
 </a>
 &nbsp;
-<a href="https://github.com/nosvagor/vagari/network/members">
+<a href="https://github.com/cogikyo/vagari/network/members">
     <img
-        src="https://img.shields.io/github/forks/nosvagor/vagari?color=a188df&logo=git&labelColor=222536&logoColor=a188df&style=for-the-badge"
+        src="https://img.shields.io/github/forks/cogikyo/vagari?color=a188df&logo=git&labelColor=222536&logoColor=a188df&style=for-the-badge"
         title="I am tormented with an everlasting itch for things remote. I love to sail forbidden seas..."
     >
 </a>
 &nbsp;
-<a href="https://github.com/nosvagor/vagari/contributors">
+<a href="https://github.com/cogikyo/vagari/contributors">
     <img
-        src="https://img.shields.io/github/contributors/nosvagor/vagari?color=85ba6d&logo=gitea&labelColor=222536&logoColor=85ba6d&style=for-the-badge"
+        src="https://img.shields.io/github/contributors/cogikyo/vagari?color=85ba6d&logo=gitea&labelColor=222536&logoColor=85ba6d&style=for-the-badge"
         title="gotta do the cooking by the book"
     >
 </a>
 &nbsp;
-<a href="https://github.com/nosvagor/vagari/issues">
+<a href="https://github.com/cogikyo/vagari/issues">
     <img
-        src="https://img.shields.io/github/issues/nosvagor/vagari?color=f2a170&logo=fireship&labelColor=222536&logoColor=f2a170&style=for-the-badge"
+        src="https://img.shields.io/github/issues/cogikyo/vagari?color=f2a170&logo=fireship&labelColor=222536&logoColor=f2a170&style=for-the-badge"
         title="this is not fine!!"
     >
 </a>
@@ -52,7 +52,7 @@
 <summary><h2>🎨 Palette</h2></summary>
 <p align="center">
     <img
-        src="https://github.com/nosvagor/vagari/blob/main/share/images/stack-v4.svg?raw=true"
+        src="https://github.com/cogikyo/vagari/blob/master/share/images/stack-v4.svg?raw=true"
         title="vagari color palette"
         width="80%"
     >
@@ -1536,22 +1536,22 @@
 
 #### 🔧 System
 
-- [hyprland](https://github.com/nosvagor/dotfiles/blob/main/config/hypr/hyprland.conf)
+- [hyprland](https://github.com/cogikyo/dotfiles/blob/master/config/hypr/hyprland.conf)
   - see `general {...}` _(for borders)_ and `decoration {...}` _(for shadows)_
-- [dunst](https://github.com/nosvagor/dotfiles/blob/main/config/dunst/dunstrc)
+- [dunst](https://github.com/cogikyo/dotfiles/blob/master/config/dunst/dunstrc)
   - see bottom of file _(underdeveloped, but it's a start)_
-- [<b>eww</b>](https://github.com/nosvagor/dotfiles/tree/main/config/eww)
-- [glava](https://github.com/nosvagor/dotfiles/tree/main/config/glava)
+- [<b>eww</b>](https://github.com/cogikyo/dotfiles/tree/master/config/eww)
+- [glava](https://github.com/cogikyo/dotfiles/tree/master/config/glava)
   - `#define COLOR (#6b88f4 * ((d / 180) + 0.69))` relevant color _(blu_2)_ for radial. bars is similar.
-- [starship](https://github.com/nosvagor/dotfiles/blob/main/config/starship.toml)
+- [starship](https://github.com/cogikyo/dotfiles/blob/master/config/starship.toml)
   - see `setup {{...}}`
 
 #### 🪐 Apps
 
-- [<b>neovim</b>](https://github.com/nosvagor/vagari.nvim)
-- [kitty](https://github.com/nosvagor/dotfiles/blob/main/config/kitty/kitty.conf)
-  - see `Color scheme: {{...}}` section and [tab_bar.py](https://github.com/nosvagor/dotfiles/blob/main/config/kitty/tab_bar.py) _(fragile; definitely needs fixing)_
-- [zsh-syntax-highlighting](https://github.com/nosvagor/dotfiles/blob/main/config/zsh/vagari-highlights.zsh)
+- [<b>neovim</b>](https://github.com/cogikyo/vagari.nvim)
+- [kitty](https://github.com/cogikyo/dotfiles/blob/master/config/kitty/kitty.conf)
+  - see `Color scheme: {{...}}` section and [tab_bar.py](https://github.com/cogikyo/dotfiles/blob/master/config/kitty/tab_bar.py) _(fragile; definitely needs fixing)_
+- [zsh-syntax-highlighting](https://github.com/cogikyo/dotfiles/blob/master/config/zsh/vagari-highlights.zsh)
   <!-- - [lazygit]() -->
   <!-- - [fzf]() -->
   <!-- - [bat]()  -->
@@ -1561,7 +1561,7 @@
 
 #### ✨ Web
 
-- [<b>Firefox</b>](https://github.com/nosvagor/vagari.firefox)
+- [<b>Firefox</b>](https://github.com/cogikyo/vagari.firefox)
   <!-- - [Dark Reader]() -->
   <!-- - [Vimium]() -->
   <!-- - [GitHub]() -->
@@ -1585,7 +1585,7 @@
 
 <a href="https://youtube.com/playlist?list=PLND1JCRq8Vuh3f0P5qjrSdb5eC1ZfZwWJ">
 <img
-        src="https://github.com/nosvagor/vagari/blob/main/share/images/friedrich/arrival-large-decor.png?raw=true"
+        src="https://github.com/cogikyo/vagari/blob/master/share/images/friedrich/arrival-large-decor.png?raw=true"
         width="36%"
         align="right"
     >
@@ -1739,7 +1739,7 @@ in the philosophy of _vagari_. Anyone can make a [color
 scheme](https://www.slant.co/topics/358/~best-color-themes-for-text-editors),
 and many others will be better for certain people in certain contexts. In the
 end, _vagari_ is not trying to be the _best_, or the _most popular_, color scheme
-([functionality/appeal is are merely useful qualities](https://github.com/nosvagor/vagari#is-fashion-invented-or-discovered)).
+([functionality/appeal is are merely useful qualities](https://github.com/cogikyo/vagari#is-fashion-invented-or-discovered)).
 
 Instead, at it's core, _vagari_ is trying to be the most _meaningful_ color
 scheme. _vagari_ assumes that most other color schemes do not allow the _art of
@@ -1763,7 +1763,7 @@ _meaning_ via the injection of _new ideas_, provided by _new users_.
 > i.e., a dance involving [computational
 > irreducibly](https://youtu.be/mfW7pvlrzyM),
 > [information](https://youtu.be/v68zYyaEmEA?t=485), and
-> [chaos](https://github.com/nosvagor/vagari#chaos-is-not-chaotic).
+> [chaos](https://github.com/cogikyo/vagari#chaos-is-not-chaotic).
 
 Particularly, _vagari_'s philosophy is obsessed with dealing with _complex_ systems. Because
 of this, the embrace of chaos is at the core of the design philosophy. _vagari_
